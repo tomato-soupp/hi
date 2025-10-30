@@ -1,650 +1,704 @@
-html, body, div, span, applet, object, iframe,
-h1, h2, h3, h4, h5, h6, p, blockquote, pre,
-a, abbr, acronym, address, big, cite, code,
-del, dfn, em, font, img, ins, kbd, q, s, samp,
-small, strike, strong, sub, sup, tt, var,
-dl, dt, dd, ol, ul, li,
-fieldset, form, label, legend,
-table, caption, tbody, tfoot, thead, tr, th, td {
-	margin: 0;
-	padding: 0;
-	border: 0;
-	outline: 0;
-	font-weight: inherit;
-	font-style: inherit;
-	font-size: 100%;
-	font-family: inherit;
-	vertical-align: baseline;
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+font,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td {
+  border: 0;
+  font-family: inherit;
+  font-size: 100%;
+  font-style: inherit;
+  font-weight: inherit;
+  margin: 0;
+  outline: 0;
+  padding: 0;
+  vertical-align: baseline;
 }
+
 /* remember to define focus styles! */
 :focus {
-	outline: 0;
+  outline: 0;
 }
+
 body {
-	line-height: 1;
-	color: black;
-	background: white;
+  background: white;
+  color: black;
+  line-height: 1;
 }
-ol, ul {
-	list-style: none;
+
+ol,
+ul {
+  list-style: none;
 }
+
 /* tables still need 'cellspacing="0"' in the markup */
 table {
-	border-collapse: separate;
-	border-spacing: 0;
-}
-caption, th, td {
-	text-align: left;
-	font-weight: normal;
-}
-blockquote:before, blockquote:after,
-q:before, q:after {
-	content: "";
-}
-blockquote, q {
-	quotes: "" "";
+  border-collapse: separate;
+  border-spacing: 0;
 }
 
-/*=============================BEGIN CSS=================================*/
+caption,
+th,
+td {
+  font-weight: normal;
+  text-align: left;
+}
 
-html, body {
-  height: 100%;
-	width: 100%;
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: "";
+}
+
+blockquote,
+q {
+  quotes: "" "";
+}
+
+/* =============================BEGIN CSS================================= */
+
+html,
+body {
+  cursor: default;
   font-family: "Open Sans";
-	touch-action: manipulation;
-	cursor: default;
+  height: 100%;
+  touch-action: manipulation;
+  width: 100%;
 }
 
 .navbar {
-	position: absolute;
-	top: 0;
-	height: 49px;
-	background: #101619;
-	width: 100%;
-	border-bottom: 1px #186144 solid;
-	z-index: 2;
+  background: #101619;
+  border-bottom: 1px #186144 solid;
+  height: 49px;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 2;
 }
 
 .navbar ul li a {
-	color: #fff;
-	text-decoration: none;
-	margin-right: 50px;
-	line-height: 50px;
-	float: left;
+  color: #fff;
+  float: left;
+  line-height: 50px;
+  margin-right: 50px;
+  text-decoration: none;
 }
 
 .headerLogo {
-	width: 178px;
-	height: 31px;
-	margin-left: 20px;
-	margin-top: 9px;
-	float: left;
-	background: url(https://i.imgur.com/zoKOaEY.png) no-repeat;
+  background: url("https://i.imgur.com/zoKOaEY.png") no-repeat;
+  float: left;
+  height: 31px;
+  margin-left: 20px;
+  margin-top: 9px;
+  width: 178px;
 }
 
 .about {
-	color: #fff;
-	text-decoration: none;
-	margin-right: 50px;
-	line-height: 50px;
-	float: right;
-	cursor: pointer;
+  color: #fff;
+  cursor: pointer;
+  float: right;
+  line-height: 50px;
+  margin-right: 50px;
+  text-decoration: none;
 }
 
 .aboutContainer {
-	position: relative;
-	top: 50px;
-	height: 300px;
-	overflow: hidden;
+  height: 300px;
+  overflow: hidden;
+  position: relative;
+  top: 50px;
 }
 
 .aboutInfo {
-	color: #fff;
-	text-align: center;
+  color: #fff;
+  text-align: center;
 }
 
 .aboutHeader {
-	font-family: 'Rajdhani', sans-serif;
-	font-size: 30px;
-	margin-top: 20px;
+  font-family: Rajdhani, sans-serif;
+  font-size: 30px;
+  margin-top: 20px;
 }
 
 .aboutBody {
-	width: 70%;
-	margin: 10px auto;
+  margin: 10px auto;
+  width: 70%;
 }
 
 .aboutDevelopers {
-	position: relative;
-	display: flex;
-	justify-content: space-around;
-	text-align: center;
-	width: 800px;
-	margin: 0 auto;
+  display: flex;
+  justify-content: space-around;
+  margin: 0 auto;
+  position: relative;
+  text-align: center;
+  width: 800px;
 }
 
 .aboutDev {
-	width: 350px;
-	float: left;
+  float: left;
+  width: 350px;
 }
 
 .aboutDevName {
-	display: block;
-	font-family: 'Rajdhani', sans-serif;
-	font-size: 20px;
-	color: #186144;
-	width: 150px;
-	margin: 20px auto 5px;
-	border-bottom: 1px #1E2C36 solid;
-	text-decoration: none;
+  border-bottom: 1px #1e2c36 solid;
+  color: #186144;
+  display: block;
+  font-family: Rajdhani, sans-serif;
+  font-size: 20px;
+  margin: 20px auto 5px;
+  text-decoration: none;
+  width: 150px;
 }
 
 .aboutDevDesc {
-	font-size: 14px;
+  font-size: 14px;
 }
 
 .left {
-	position: absolute;
-	display: inline-block;
-	width: 70%;
-	height: 100%;
-	left: 0;
-	overflow: hidden;
+  display: inline-block;
+  height: 100%;
+  left: 0;
+  overflow: hidden;
+  position: absolute;
+  width: 70%;
 }
 
 .display {
-	position: relative;
+  background: #1e2c36;
   height: 100%;
+  position: relative;
   width: 100%;
-	background: #1E2C36;
 }
 
 .unboxing {
-	display: block;
-	position: absolute;
-	top: 0;
-	left: 0;
-	height: 100%;
-	width: 100%;
-	opacity: 1;
+  display: block;
+  height: 100%;
+  left: 0;
+  opacity: 1;
+  position: absolute;
+  top: 0;
+  width: 100%;
 }
 
 .tooltipAnchor {
-	display: none;
-	position: absolute;
-	text-align: center;
-	font-size: 10px;
-	height: 25px;
-	line-height: 25px;
-	background-color: rgba(24, 97, 68, 0.9);
-	border-radius: 3px;
-	color: #fff;
-	width: 200px;
-	z-index: 20;
+  background-color: rgb(24 97 68 / 90%);
+  border-radius: 3px;
+  color: #fff;
+  display: none;
+  font-size: 10px;
+  height: 25px;
+  line-height: 25px;
+  position: absolute;
+  text-align: center;
+  width: 200px;
+  z-index: 20;
 }
 
-.tooltipAnchor:before {
-	content: "";
-	display: block;
-	position: absolute;
-	width: 0;
-	height: 0;
-	border-top: 5px rgba(24, 97, 68, 0.9) solid;
-	border-left: 5px transparent solid;
-	border-right: 5px transparent solid;
-	left: 0;
-	right: 0;
-	margin: 0 auto;
-	top: 25px;
+.tooltipAnchor::before {
+  border-left: 5px transparent solid;
+  border-right: 5px transparent solid;
+  border-top: 5px rgb(24 97 68 / 90%) solid;
+  content: "";
+  display: block;
+  height: 0;
+  left: 0;
+  margin: 0 auto;
+  position: absolute;
+  right: 0;
+  top: 25px;
+  width: 0;
 }
 
 .backgroundImage {
-	height: 100%;
-	width: 100%;
+  height: 100%;
+  width: 100%;
 }
 
-.backgroundImage:before {
-	content: "";
-	position: relative;
-	display: block;
-	height: 100%;
-	width: 100%;
-	background: linear-gradient(rgba(0, 23, 40, 0.6),rgba(0, 23, 40, 0.6)), url("../images/sunburst.png");
-	background-position: center;
-	animation: infRotate 25s linear infinite;
+.backgroundImage::before {
+  animation: infRotate 25s linear infinite;
+  background:
+    linear-gradient(rgb(0 23 40 / 60%), rgb(0 23 40 / 60%)),
+    url("../images/sunburst.png");
+  background-position: center;
+  content: "";
+  display: block;
+  height: 100%;
+  position: relative;
+  width: 100%;
 }
 
 .caseDisplay {
-	height: 182px;
-	width: 240px;
-	position: absolute;
-	top: 0;
-	right: 0;
-	left: 0;
-	bottom: 0;
-	margin: auto;
-	transition: .2s;
-	cursor: pointer;
-	padding-top: 10px;
+  inset: 0;
+  cursor: pointer;
+  height: 182px;
+  margin: auto;
+  padding-top: 10px;
+  position: absolute;
+  transition: 0.2s;
+  width: 240px;
 }
 
 .caseDisplay:active {
-	padding-top: 0px;
+  padding-top: 0;
 }
 
 .caseInfoContainer {
-	position: absolute;
-	right: 0;
-	left: -45%;
-	bottom: -50px;
-	text-align: center;
-	width: 450px;
+  bottom: -50px;
+  left: -45%;
+  position: absolute;
+  right: 0;
+  text-align: center;
+  width: 450px;
 }
 
 .caseName {
-	font-size: 22px;
-	color: #fff;
+  color: #fff;
+  font-size: 22px;
 }
 
 .priceContainer {
-	font-weight: 200;
-	color: #fff;
-	margin-top: 5px;
+  color: #fff;
+  font-weight: 200;
+  margin-top: 5px;
 }
 
 .casePrice {
-	display: inline-block;
+  display: inline-block;
 }
 
 .keyPrice {
-	display: inline-block;
+  display: inline-block;
 }
 
 .jackpot {
-	display: none;
-	position: absolute;
-	top: 0;
-	left: 0;
-	height: 100%;
-	width: 100%;
-	opacity: 1;
-	background: #111715;
-	/*background: linear-gradient(rgba(0, 40, 1, 0.6),rgba(0, 40, 1, 0.6)), url("../images/sunburst.png");
+  background: #111715;
+  display: none;
+  height: 100%;
+  left: 0;
+  opacity: 1;
+  position: absolute;
+  top: 0;
+  width: 100%;
+
+  /* background: linear-gradient(rgba(0, 40, 1, 0.6),rgba(0, 40, 1, 0.6)), url("../images/sunburst.png");
 	background-position: center;
-	animation: infRotate 25s linear infinite;*/
+	animation: infRotate 25s linear infinite; */
 }
 
 .jackpotDifficultyContainer {
-	display: flex;
-	justify-content: space-around;
-	height: 30px;
-	width: 100%;
+  display: flex;
+  height: 30px;
+  justify-content: space-around;
+  width: 100%;
 }
 
 .jackpotDifficultyContainer div {
-	font-family: 'Rajdhani', sans-serif;
+  background: #090d10;
+  border: 1px #186144 solid;
+  border-left: 1px transparent;
   color: #273135;
-	line-height: 30px;
-	float: left;
-	width: 33.3%;
-	background: #090D10;
-	text-align: center;
-	border: 1px #186144 solid;
-	border-left: 1px transparent;
-	cursor: pointer;
+  cursor: pointer;
+  float: left;
+  font-family: Rajdhani, sans-serif;
+  line-height: 30px;
+  text-align: center;
+  width: 33.3%;
 }
 
 .jackpotDifficultyContainer div.active {
-	background: #25793B;
-	color: #59BB32;
+  background: #25793b;
+  color: #59bb32;
 }
 
 .jackpotStats {
-	height: 125px;
-	position: absolute;
-	right: 0;
-	left: 0;
-	bottom: 75px;
+  bottom: 75px;
+  height: 125px;
+  left: 0;
+  position: absolute;
+  right: 0;
 }
 
 .jackpotCurrentWorth {
-	text-align: center;
-	color: #fff;
-	font-size: 15px;
-	margin-top: 4px;
+  color: #fff;
+  font-size: 15px;
+  margin-top: 4px;
+  text-align: center;
 }
 
 .jackpotPercentOfTickets {
-	text-align: center;
-	color: #fff;
-	font-size: 15px;
-	margin-top: 4px;
+  color: #fff;
+  font-size: 15px;
+  margin-top: 4px;
+  text-align: center;
 }
 
 .canvasContainer {
-	width: 100%;
+  width: 100%;
 }
 
 #canvasCircle {
-	display: block;
-	margin: 0 auto;
+  display: block;
+  margin: 0 auto;
 }
 
 .jackpotTopContainer {
-	position: absolute;
-	top: 0;
-	right: 0;
-	left: 0;
-	bottom: 395px;
-	width: 100%;
+  inset: 0 0 395px;
+  position: absolute;
+  width: 100%;
 }
 
 .jackpotTop {
-	height: 100%;
-	width: 100%;
-	background: #101619;
-	border-bottom: 1px #186144 solid;
-	background: linear-gradient(rgba(16, 22, 25, .5), rgba(16, 22, 25, 1)), url(http://i.imgur.com/vakyLA5.png);
-	background-size: cover;
+  background: #101619;
+  background:
+    linear-gradient(rgb(16 22 25 / 50%), rgb(16 22 25 / 100%)),
+    url("http://i.imgur.com/vakyLA5.png");
+  background-size: cover;
+  border-bottom: 1px #186144 solid;
+  height: 100%;
+  width: 100%;
 }
 
 .jackpotCountDown {
-	text-align: center;
-	color: #fff;
-	font-size: 25px;
+  color: #fff;
+  font-size: 25px;
+  text-align: center;
 }
 
 .jackpotCountDownLabel {
-	text-align: center;
-	color: #fff;
-	font-size: 15px;
-	margin-top: 4px;
+  color: #fff;
+  font-size: 15px;
+  margin-top: 4px;
+  text-align: center;
 }
 
 .winnerIs {
-	text-align: center;
-	color: #fff;
-	font-size: 25px;
+  color: #fff;
+  font-size: 25px;
+  text-align: center;
 }
 
 .depositorItemsLabel {
-	float: right;
-	margin-right: 300px;
+  float: right;
+  margin-right: 300px;
 }
 
 .depositorPriceLabel {
-	float: left;
-	margin-left: 304px;
+  float: left;
+  margin-left: 304px;
 }
 
 .depositorNameLabel {
-	float: left;
-	margin-left: 85px;
+  float: left;
+  margin-left: 85px;
 }
 
 .depositorLabel {
-	position: absolute;
-	width: 100%;
-	bottom: 0;
-	height: 50px;
-	line-height: 50px;
-	color: #fff;
-	background: #0E0E0E;
-	border-top: 1px #272727 solid;
+  background: #0e0e0e;
+  border-top: 1px #272727 solid;
+  bottom: 0;
+  color: #fff;
+  height: 50px;
+  line-height: 50px;
+  position: absolute;
+  width: 100%;
 }
 
 .jackpotRightContainer {
-	display: none;
-	position: relative;
-	height: 100%;
-	width: 100%;
-	overflow: hidden;
+  display: none;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
 }
 
 .jackpotRightToBet {
-	position: absolute;
-	display: flex;
-	justify-content: center;
-	bottom: 80px;
-	width: 100%;
-	left: 0;
-	right: 0;
-	height: 85px;
-	background: #101619;
+  background: #101619;
+  bottom: 80px;
+  display: flex;
+  height: 85px;
+  justify-content: center;
+  left: 0;
+  position: absolute;
+  right: 0;
+  width: 100%;
 }
 
 .jackpotRightPlayer {
-	position: absolute;
+  background: #101619;
+  border-bottom: 1px #186144 solid;
+  bottom: 185px;
+  overflow-y: auto;
+  position: absolute;
   top: 50px;
-	bottom: 185px;
-	width: 100%;
-	background: #101619;
-	overflow-y: auto;
-	border-bottom: 1px #186144 solid;
+  width: 100%;
 }
 
 .inventoryTagContainer {
-	font-family: 'Rajdhani', sans-serif;
-	color: #354146;
-	float: left;
-	height: 20px;
-	line-height: 24px;
-	width: 100%;
-	margin-top: 1px;
+  color: #354146;
+  float: left;
+  font-family: Rajdhani, sans-serif;
+  height: 20px;
+  line-height: 24px;
+  margin-top: 1px;
+  width: 100%;
 }
 
 .inventoryTag {
-	margin-left: 7px;
+  margin-left: 7px;
 }
 
 .inventoryValue {
-	margin-right: 7px;
-	float: right;
+  float: right;
+  margin-right: 7px;
 }
 
 .jackpotRightSTBTag {
-	position: absolute;
   bottom: 165px;
-	font-family: 'Rajdhani', sans-serif;
-	color: #273135;
-	float: left;
-	height: 20px;
-	line-height: 24px;
-	padding-left: 6px;
-	width: 100%;
-	margin-top: 1px;
+  color: #273135;
+  float: left;
+  font-family: Rajdhani, sans-serif;
+  height: 20px;
+  line-height: 24px;
+  margin-top: 1px;
+  padding-left: 6px;
+  position: absolute;
+  width: 100%;
 }
 
 .inventorySwapItem {
-	position: relative;
-	width: 70px;
-	height: 70px;
-	border: 1px #1B2329 solid;
-	margin: 6.5px 0px 0px 6.5px;
-	float: left;
-	cursor: pointer;
+  border: 1px #1b2329 solid;
+  cursor: pointer;
+  float: left;
+  height: 70px;
+  margin: 6.5px 0 0 6.5px;
+  position: relative;
+  width: 70px;
 }
 
 .jackpotRightInfo {
-	position: absolute;
-	width: 100%;
-	height: 80px;
-	background: #0D1113;
-	color: #fff;
-	bottom: 0;
-	border-top: 1px #186144 solid;
+  background: #0d1113;
+  border-top: 1px #186144 solid;
+  bottom: 0;
+  color: #fff;
+  height: 80px;
+  position: absolute;
+  width: 100%;
 }
 
 .jackpotRightStartButton {
-	position: absolute;
-	right: 0;
-	top: 0;
-	text-align: center;
-	height: 100%;
-	width: 150px;
-	line-height: 80px;
-	background: #186144;
-	cursor: pointer;
+  background: #186144;
+  cursor: pointer;
+  height: 100%;
+  line-height: 80px;
+  position: absolute;
+  right: 0;
+  text-align: center;
+  top: 0;
+  width: 150px;
 }
 
 .jackpotRightStartButton:hover {
-	background: #095839;
+  background: #095839;
 }
 
 .jackpotRightSkins {
-	margin-left: 8px;
-	font-size: 25px;
-	float: left;
-	width: 300px;
+  float: left;
+  font-size: 25px;
+  margin-left: 8px;
+  width: 300px;
 }
 
 .swappedItem {
-	position: relative;
-	width: 70px;
-	height: 70px;
-	border: 1px #1B2329 solid;
-	margin: 5px 0px 0px 7px;
-	float: left;
-	cursor: pointer;
+  border: 1px #1b2329 solid;
+  cursor: pointer;
+  float: left;
+  height: 70px;
+  margin: 5px 0 0 7px;
+  position: relative;
+  width: 70px;
 }
 
 .spanTag {
-	font-size: 20px;
-	color: #186144;
+  color: #186144;
+  font-size: 20px;
 }
 
 .jackpotRightValue {
-	margin: 8px;
-	font-size: 25px;
-	float: left;
-	width: 300px;
+  float: left;
+  font-size: 25px;
+  margin: 8px;
+  width: 300px;
 }
 
 .jackpotBottomContainer {
-	position: absolute;
-	bottom: 0;
-	height: 395px;
-	width: 100%;
-	background: #151515;
-	border-top: 1px #25793B solid;
+  background: #151515;
+  border-top: 1px #25793b solid;
+  bottom: 0;
+  height: 395px;
+  position: absolute;
+  width: 100%;
 }
 
 .depositorContainer {
-	display: block;
-	width: 100%;
-	height: 100%;
-	overflow-y: auto;
+  display: block;
+  height: 100%;
+  overflow-y: auto;
+  width: 100%;
 }
 
 .jackpotDepositor {
-	height: 80px;
-	margin: 5px 5px 0px 5px;
-	background: #0E0E0E;
-	overflow: hidden;
+  background: #0e0e0e;
+  height: 80px;
+  margin: 5px 5px 0;
+  overflow: hidden;
 }
 
 .jackpotDepositor.winner {
-	background: #38340A;
-	transition: .2s;
+  background: #38340a;
+  transition: 0.2s;
 }
 
 .depositorInfo {
-	position: relative;
-	color: #FFFFFF;
-	font-size: 20px;
-	line-height: 80px;
-	height: 100%;
-	width: 100%;
-	font-family: 'Rajdhani', sans-serif;
+  color: #fff;
+  font-family: Rajdhani, sans-serif;
+  font-size: 20px;
+  height: 100%;
+  line-height: 80px;
+  position: relative;
+  width: 100%;
 }
 
 .depositorProPic {
-	height: 64px;
-	width: 64px;
-	float: left;
-	margin: 8px;
-	outline: 1px #25793B solid;
+  float: left;
+  height: 64px;
+  margin: 8px;
+  outline: 1px #25793b solid;
+  width: 64px;
 }
 
 .depositorName {
-	float: left;
-	width: 200px;
+  float: left;
+  width: 200px;
 }
 
 .depositorValue {
-	float: left;
-	margin-left: 150px;
+  float: left;
+  margin-left: 150px;
 }
 
 .depositorSkinContainer {
-	height: 80px;
-	float: right;
+  float: right;
+  height: 80px;
 }
 
 .depositorSkin {
-	position: relative;
-	width: 70px;
-	height: 70px;
-	border: 1px #1B2329 solid;
-	margin: 4px;
-	float: right;
+  border: 1px #1b2329 solid;
+  float: right;
+  height: 70px;
+  margin: 4px;
+  position: relative;
+  width: 70px;
 }
 
 .depositorSkin img {
-	height: 70px;
-	width: 70px;
+  height: 70px;
+  width: 70px;
 }
 
 .modalWindow {
-	display: none;
-	position: absolute;
-	background: rgba(0, 0, 0, 0.5);
-	right: 0;
-	left: 0;
-	top: 0;
-	bottom: 0;
-	z-index: 10;
+  background: rgb(0 0 0 / 50%);
+  inset: 0;
+  display: none;
+  position: absolute;
+  z-index: 10;
 }
 
 .modalMain.unbox {
-	position: absolute;
-	top: 0;
-	right: 0;
-	left: 0;
-	bottom: 0;
-	margin: auto;
-	height: 600px;
-	width: 700px;
-	background: #101619;
-	border: 1px #186144 solid;
+  background: #101619;
+  border: 1px #186144 solid;
+  inset: 0;
+  height: 600px;
+  margin: auto;
+  position: absolute;
+  width: 700px;
 }
 
 .modalMain.winner {
-	position: absolute;
-	top: 0;
-	right: 0;
-	left: 0;
-	bottom: 0;
-	margin: auto;
-	height: 500px;
-	width: 900px;
-	text-align: center;
-	background: #101916;
-	border: 1px #186144 solid;
-	box-shadow: 0 0 125px rgba(24, 109, 63, 0.87);
+  background: #101916;
+  border: 1px #186144 solid;
+  inset: 0;
+  box-shadow: 0 0 125px rgb(24 109 63 / 87%);
+  height: 500px;
+  margin: auto;
+  position: absolute;
+  text-align: center;
+  width: 900px;
 }
 
 .modalSkinName {
-	font-size: 25px;
-	color: #fff;
-	text-align: center;
+  color: #fff;
+  font-size: 25px;
+  text-align: center;
 }
 
 .modalMain img {
-	display: block;
-	height: 450px;
-	width: 450px;
-	margin: 0 auto;
+  display: block;
+  height: 450px;
+  margin: 0 auto;
+  width: 450px;
 }
 
 .winnerAmount {
@@ -652,22 +706,22 @@ html, body {
 }
 
 .winnerModalSkinContainer {
-	margin-top: 20px;
-	display: flex;
-	justify-content: center;
-	flex-flow: row wrap;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  margin-top: 20px;
 }
 
 .winnerModalHeader {
-	margin: 20px;
-	font-size: 40px;
-	color: #fff;
+  color: #fff;
+  font-size: 40px;
+  margin: 20px;
 }
 
 .winnerModalMessage {
-	font-size: 30px;
-	color: #fff;
-	margin: 20px;
+  color: #fff;
+  font-size: 30px;
+  margin: 20px;
 }
 
 .winnerModalWarnMessage {
@@ -675,20 +729,20 @@ html, body {
 }
 
 .modalClose {
-	position: absolute;
-	right: 0;
-	width: 30px;
-	height: 30px;
-	line-height: 30px;
-	color: #2D9E71;
-	background: #186144;
-	cursor: pointer;
-	transition: .2s;
+  background: #186144;
+  color: #2d9e71;
+  cursor: pointer;
+  height: 30px;
+  line-height: 30px;
+  position: absolute;
+  right: 0;
+  transition: 0.2s;
+  width: 30px;
 }
 
 .modalClose:hover {
-	color: #186144;
-	background: #2D9E71;
+  background: #2d9e71;
+  color: #186144;
 }
 
 /*
@@ -718,174 +772,178 @@ html, body {
 }
 */
 .modalClose.unbox {
-	position: absolute;
-	right: 0;
-	left: 0;
+  background: linear-gradient(#1d7751, #0e382c);
+  border: 2px #25793b solid;
+  border-radius: 5px;
   bottom: 30px;
-	font-size: 20px;
-	font-family: 'Rajdhani', sans-serif;
-	text-align: center;
-	line-height: 40px;
-	color: #fff;
-	margin: 0 auto;
-	width: 150px;
-	height: 40px;
-	background: linear-gradient(#1d7751, #0e382c);
-	border: 2px #25793b solid;
-	border-radius: 5px;
-	text-shadow: 0 0 10px rgba(255,255,255,0.3);
-	transition: .1s;
-	transform: scale(1);
-	cursor: pointer;
-	-webkit-user-select: none;
-	box-shadow: 0 0 25px rgba(0,117,9,0.5);
-	overflow: hidden;
+  box-shadow: 0 0 25px rgb(0 117 9 / 50%);
+  color: #fff;
+  cursor: pointer;
+  font-family: Rajdhani, sans-serif;
+  font-size: 20px;
+  height: 40px;
+  left: 0;
+  line-height: 40px;
+  margin: 0 auto;
+  overflow: hidden;
+  position: absolute;
+  right: 0;
+  text-align: center;
+  text-shadow: 0 0 10px rgb(255 255 255 / 30%);
+  transform: scale(1);
+  transition: 0.1s;
+  user-select: none;
+  width: 150px;
 }
 
 .right {
-	position: absolute;
-	right: 0;
-	top: 0;
-	bottom: 0;
-	width: 575px;
-	background: #090D10;
-	border-left: 1px #186144 solid;
+  background: #090d10;
+  border-left: 1px #186144 solid;
+  bottom: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 575px;
 }
 
 .rightMain {
-	width: 100%;
-	background: #101619;
-	position: absolute;
-	top: 82px;
-	bottom: 135px;
-	right: 0;
-	left: 0;
+  background: #101619;
+  inset: 82px 0 135px;
+  position: absolute;
+  width: 100%;
 }
 
 .upgradeContainer {
-	display: none;
-	height: 100%;
-	width: 100%;
-	position: relative;
+  display: none;
+  height: 100%;
+  position: relative;
+  width: 100%;
 }
 
 .stackingUpgradeContainer {
-	position: absolute;
-	right: 0;
-	left: 0;
-	bottom: 125px;
-	top: 0;
+  inset: 0 0 125px;
+  position: absolute;
 }
 
 .permUpgradeContainer {
-	position: absolute;
-	left: 0;
-	right: 0;
-	bottom: 0;
-	height: 125px;
-	border-top: 1px #186144 solid;
-	/*display: flex;*/
-	display: none;
-	justify-content: space-around;
-	background: #0F843F;
+  background: #0f843f;
+  border-top: 1px #186144 solid;
+  bottom: 0;
+
+  /* display: flex; */
+  display: none;
+  height: 125px;
+  justify-content: space-around;
+  left: 0;
+  position: absolute;
+  right: 0;
 }
 
 .permUpgrade {
-	position: relative;
-	height: 125px;
+  background: #0f843f;
+  box-shadow:
+    inset 0 0 0 2px #0a5d2c,
+    inset 0 0 0 6px #0a7134,
+    inset 0 0 0 8px #068c3d;
+  color: #0a5d2c;
+  height: 125px;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
   width: 25%;
-	background: #0F843F;
-	box-shadow: inset 0 0 0 2px #0A5D2C, inset 0 0 0 6px #0A7134, inset 0 0 0 8px #068C3D;
-	text-align: center;
-	color: #0A5D2C;
-	overflow: hidden;
 }
 
 .permUpgrade.locked {
-	background: #4A4A4A;
-	box-shadow: inset 0 0 0 2px #5D5D5D, inset 0 0 0 6px #4A4A4A, inset 0 0 0 8px #525252;
-	color: #585858;
+  background: #4a4a4a;
+  box-shadow:
+    inset 0 0 0 2px #5d5d5d,
+    inset 0 0 0 6px #4a4a4a,
+    inset 0 0 0 8px #525252;
+  color: #585858;
 }
 
 .permUpgrade i {
-	display: block;
-	margin-top: 38px;
+  display: block;
+  margin-top: 38px;
 }
 
 .permUpgradeLabel {
 }
 
 .inventoryContainer {
-	position: relative;
-	height: 100%;
-	width: 100%;
-	overflow: hidden;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
 }
 
 .inventoryItemContainer {
-	position: absolute;
-	display: block;
-	width: 100%;
-	float: left;
-	top: 25px;
-	bottom: 0;
-	overflow-y: scroll;
-	overflow-x: hidden;
+  bottom: 0;
+  display: block;
+  float: left;
+  overflow: hidden scroll;
+  position: absolute;
+  top: 25px;
+  width: 100%;
 }
 
 .upgrade.cantAfford {
-	background: #150C0C;
-	/*color: #080808;*/
+  background: #150c0c;
+
+  /* color: #080808; */
 }
 
 .upgrade {
-	position: relative;
-	color: #fff;
-	height: 100px;
-	width: 570px;
-	background: #090D10;
-	margin: 2px auto;
-	overflow: auto;
-	border-radius: 3px;
-	cursor: pointer;
-	box-shadow: inset 0 0 0 2px #090D10, inset 0 0 0 6px #101619, inset 0 0 0 8px #0B1015;
+  background: #090d10;
+  border-radius: 3px;
+  box-shadow:
+    inset 0 0 0 2px #090d10,
+    inset 0 0 0 6px #101619,
+    inset 0 0 0 8px #0b1015;
+  color: #fff;
+  cursor: pointer;
+  height: 100px;
+  margin: 2px auto;
+  overflow: auto;
+  position: relative;
+  width: 570px;
 }
 
 .upgradePicture {
-	height: 76px;
-	width: 76px;
-	float: left;
-	margin: 10px;
-	border: 2px #186144 solid;
+  border: 2px #186144 solid;
+  float: left;
+  height: 76px;
+  margin: 10px;
+  width: 76px;
 }
 
 .upgradePicture img {
-	height: 100%;
-	width: 100%;
+  height: 100%;
+  width: 100%;
 }
 
 .upgradeInfo {
-	margin-top: 10px;
+  margin-top: 10px;
 }
 
 .upgradePriceLabel {
-	position: absolute;
-	top: 0;
-	right: 0;
-	float: right;
-	margin: 10px;
+  float: right;
+  margin: 10px;
+  position: absolute;
+  right: 0;
+  top: 0;
 }
 
 .upgradeAmountLabel {
-	position: absolute;
-	bottom: 0;
-	right: 0;
-	float: right;
-	margin: 10px;
+  bottom: 0;
+  float: right;
+  margin: 10px;
+  position: absolute;
+  right: 0;
 }
 
 .upgradeDesc {
-	margin-top: 10px;
+  margin-top: 10px;
 }
 
 .upgradeName {
@@ -893,92 +951,88 @@ html, body {
 }
 
 .tradeButtonContainer {
-	height: 135px;
-	position: absolute;
-	width: 100%;
-	bottom: 0;
-	border-top: 1px #186144 solid;
+  border-top: 1px #186144 solid;
+  bottom: 0;
+  height: 135px;
+  position: absolute;
+  width: 100%;
 }
 
 .container {
+  background: #0f1317;
   height: 100%;
-	width: 100%;
-	background: #0F1317;
+  width: 100%;
 }
 
 .main {
-	overflow: hidden;
-	top: 50px;
-	position: absolute;
-	left: 0;
-	right: 0;
-	bottom: 0;
-	transition: 1s;
+  inset: 50px 0 0;
+  overflow: hidden;
+  position: absolute;
+  transition: 1s;
 }
 
 .main.small {
-	top: 350px;
-	border-top: 1px #186144 solid;
+  border-top: 1px #186144 solid;
+  top: 350px;
 }
 
 .button:hover {
-  text-shadow: 0 0 10px rgba(255,255,255,0.5);
+  text-shadow: 0 0 10px rgb(255 255 255 / 50%);
   transform: scale(1.05);
 }
 
 .button:active {
   background: linear-gradient(#1f8258, #114435);
-  text-shadow: 0 0 10px rgba(255,255,255,0.5);
+  box-shadow: 0 0 35px rgb(43 137 68 / 50%);
+  text-shadow: 0 0 10px rgb(255 255 255 / 50%);
   transform: scale(1);
-  box-shadow: 0 0 35px rgba(43,137,68,0.5);
 }
 
 .tabContainer {
-	margin-top: 2px;
-	float: left;
-	width: 100%;
-	height: 50px;
-	overflow: hidden;
+  float: left;
+  height: 50px;
+  margin-top: 2px;
+  overflow: hidden;
+  width: 100%;
 }
 
 .tab {
-	background: red;
-	float: left;
-	height: 50px;
-	width: 95px;
-	background: #0D1113;
-	margin-right: 1px;
-	color: #2F2F2F;
-	text-align: center;
-	line-height: 50px;
-	border-bottom: 1px #090D10 solid;
-	cursor: pointer;
+  background: red;
+  background: #0d1113;
+  border-bottom: 1px #090d10 solid;
+  color: #2f2f2f;
+  cursor: pointer;
+  float: left;
+  height: 50px;
+  line-height: 50px;
+  margin-right: 1px;
+  text-align: center;
+  width: 95px;
 }
 
 .tab.active {
-	color: #fff;
-	background: #101619;
-	border-bottom: 1px #101619 solid;
+  background: #101619;
+  border-bottom: 1px #101619 solid;
+  color: #fff;
 }
 
 .caseContainer {
-	display: none;
-	height: 100%;
-	width: 100%;
-	overflow-y: auto;
-	overflow-x: hidden;
+  display: none;
+  height: 100%;
+  overflow: hidden auto;
+  width: 100%;
 }
 
 .case {
-	position: relative;
-	color: #fff;
-	height: 100px;
-	width: 570px;
-	background: #090D10;
-	margin: 2px auto;
-	overflow: auto;
-	border-radius: 3px;
-	cursor: pointer;
+  background: #090d10;
+  border-radius: 3px;
+  color: #fff;
+  cursor: pointer;
+  height: 100px;
+  margin: 2px auto;
+  overflow: auto;
+  position: relative;
+  width: 570px;
 }
 
 .caseInfo {
@@ -986,50 +1040,51 @@ html, body {
 }
 
 .caseTitle {
-	font-weight: 600;
+  font-weight: 600;
 }
 
 .caseValue {
-	margin-top: 10px;
+  margin-top: 10px;
 }
 
 .casePicture {
-	height: 76px;
-	width: 76px;
-	float: left;
-	margin: 9px;
-	border: 2px #BA7729 solid;
+  border: 2px #ba7729 solid;
+  float: left;
+  height: 76px;
+  margin: 9px;
+  width: 76px;
 }
 
 .casePicture img {
-	margin-top: 7px;
-	height: 80%;
-	width: 100%;
+  height: 80%;
+  margin-top: 7px;
+  width: 100%;
 }
 
 .mainInfo {
-	position: relative;
-	overflow: hidden;
-	color: #fff;
-	width: 100%;
-	height: 30px;
-	border-bottom: 1px #186144 solid;
+  border-bottom: 1px #186144 solid;
+  color: #fff;
+  height: 30px;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
 }
 
 .mainInfoLabel {
-	color: #186144;
-	margin: 0px 10px;
-	height: 100%;
-	line-height: 30px;
+  color: #186144;
+  height: 100%;
+  line-height: 30px;
+  margin: 0 10px;
 }
 
 .mainInfoLabelWarning {
-	position: relative;
-	display: none;
-	font-size: 1.1em;
-	color: #A02020;
-	cursor: pointer;
+  color: #a02020;
+  cursor: pointer;
+  display: none;
+  font-size: 1.1em;
+  position: relative;
 }
+
 /*
 .mainInfoLabelWarning:before {
 	top: 2px;
@@ -1049,143 +1104,142 @@ html, body {
 }
 */
 .mainInfoLabel.wallet {
-	float: right;
+  float: right;
 }
 
 .mainInfoLabel.inv {
-	float: left;
+  float: left;
 }
 
 .mainInfoLabel span {
-	color: #fff;
+  color: #fff;
 }
 
 .money {
-
 }
 
 .inventorySpace {
-	margin-top: 10px;
-	font-size: 20px;
+  font-size: 20px;
+  margin-top: 10px;
 }
 
 .itemPrice {
-	font-size: 13px;
-	position: absolute;
-	bottom: 0;
-	height: 15px;
-	text-align: center;
-	background: #080808;
-	width: 100%;
-	line-height: 15px;
-	color: #fff;
+  background: #080808;
+  bottom: 0;
+  color: #fff;
+  font-size: 13px;
+  height: 15px;
+  line-height: 15px;
+  position: absolute;
+  text-align: center;
+  width: 100%;
 }
 
 .inventoryItem {
-	position: relative;
-	width: 70px;
-	height: 70px;
-	border: 1px #1B2329 solid;
-	margin: 6.5px 0px 0px 6.5px;
-	float: left;
-	cursor: pointer;
+  border: 1px #1b2329 solid;
+  cursor: pointer;
+  float: left;
+  height: 70px;
+  margin: 6.5px 0 0 6.5px;
+  position: relative;
+  width: 70px;
 }
 
 .inventoryItem img {
-	width: 100%;
-	height: 100%;
+  height: 100%;
+  width: 100%;
 }
 
 div.consumer {
-	border: 1px #B0C3D9 solid;
+  border: 1px #b0c3d9 solid;
 }
 
 div.industrial {
-	border: 1px #5E98D9 solid;
+  border: 1px #5e98d9 solid;
 }
 
 div.milspec {
-	border: 1px #4B69FF solid;
+  border: 1px #4b69ff solid;
 }
 
 div.restricted {
-	border: 1px #8847FF solid;
+  border: 1px #8847ff solid;
 }
 
 div.classified {
-	border: 1px #D32CE6 solid;
+  border: 1px #d32ce6 solid;
 }
 
 div.covert {
-	border: 1px #C12222 solid;
+  border: 1px #c12222 solid;
 }
 
 div.knife {
-	border: 1px #FFD700 solid;
+  border: 1px #ffd700 solid;
 }
 
 .notification.hidden {
-	top: -50px;
+  top: -50px;
 }
 
 .notification {
-	position: absolute;
-	left: 0;
-	right: 0;
-	top: 7px;
-	width: 800px;
-	height: 35px;
-	line-height: 35px;
-	text-align: center;
-	background: #186144;
-	color: #fff;
-	margin: 0 auto;
-	z-index: 10;
-	border-radius: 3px;
-	cursor: pointer;
-	transition: .5s;
+  background: #186144;
+  border-radius: 3px;
+  color: #fff;
+  cursor: pointer;
+  height: 35px;
+  left: 0;
+  line-height: 35px;
+  margin: 0 auto;
+  position: absolute;
+  right: 0;
+  text-align: center;
+  top: 7px;
+  transition: 0.5s;
+  width: 800px;
+  z-index: 10;
 }
 
 .settings {
-	float: right;
-	height: 49px;
-	width: 50px;
-	border-left: 1px #186144 solid;
-	background-image: url(https://i.imgur.com/Pw82Pa6.png);
-	background-repeat: no-repeat;
-	background-size: 70% 70%;
-	background-position: center;
-	transition: .1s;
+  background-image: url("https://i.imgur.com/Pw82Pa6.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 70% 70%;
+  border-left: 1px #186144 solid;
+  float: right;
+  height: 49px;
+  transition: 0.1s;
+  width: 50px;
 }
 
 .settings:hover {
-	background-color: #1A2929;
+  background-color: #1a2929;
 }
 
 .settingsList {
-	color: #fff;
-	position: absolute;
-	right: 0;
-	top: 50px;
-	width: 575px;
-	background: #1A2929;
-	border-bottom: 1px #186144 solid;
-	z-index: 1;
-	transition: .5s;
+  background: #1a2929;
+  border-bottom: 1px #186144 solid;
+  color: #fff;
+  position: absolute;
+  right: 0;
+  top: 50px;
+  transition: 0.5s;
+  width: 575px;
+  z-index: 1;
 }
 
 .settingsList li {
-	list-style: none;
-	margin: 10px 20px;
+  list-style: none;
+  margin: 10px 20px;
 }
 
 .settingsList li h1 {
-	font-size: 25px;
-	margin-bottom: 25px;
+  font-size: 25px;
+  margin-bottom: 25px;
 }
 
 .settingsList.hidden {
-	top: -155px;
+  top: -155px;
 }
 
 #canvas {
@@ -1193,236 +1247,232 @@ div.knife {
 }
 
 #drawing {
-	z-index: 1;
+  z-index: 1;
 }
 
 .inventory {
-	font-size: 20px;
-	font-family: 'Rajdhani', sans-serif;
-	text-align: center;
-	line-height: 40px;
-	color: #fff;
-	margin: 0 auto;
-	width: 150px;
-	height: 40px;
-	background: linear-gradient(#1d7751, #0e382c);
-	border: 2px #25793b solid;
-	border-radius: 5px;
-	text-shadow: 0 0 10px rgba(255,255,255,0.3);
-	transition: .1s;
-	transform: scale(1);
-	cursor: pointer;
-	-webkit-user-select: none;
-	box-shadow: 0 0 25px rgba(0,117,9,0.5);
-	overflow: hidden;
+  background: linear-gradient(#1d7751, #0e382c);
+  border: 2px #25793b solid;
+  border-radius: 5px;
+  box-shadow: 0 0 25px rgb(0 117 9 / 50%);
+  color: #fff;
+  cursor: pointer;
+  font-family: Rajdhani, sans-serif;
+  font-size: 20px;
+  height: 40px;
+  line-height: 40px;
+  margin: 0 auto;
+  overflow: hidden;
+  text-align: center;
+  text-shadow: 0 0 10px rgb(255 255 255 / 30%);
+  transform: scale(1);
+  transition: 0.1s;
+  user-select: none;
+  width: 150px;
 }
 
 .shop {
-	font-size: 20px;
-	font-family: 'Rajdhani', sans-serif;
-	text-align: center;
-	line-height: 40px;
-	color: #fff;
-	margin: 0 auto;
-	width: 150px;
-	height: 40px;
-	background: linear-gradient(#1d7751, #0e382c);
-	border: 2px #25793b solid;
-	border-radius: 5px;
-	text-shadow: 0 0 10px rgba(255,255,255,0.3);
-	transition: .1s;
-	transform: scale(1);
-	cursor: pointer;
-	-webkit-user-select: none;
-	box-shadow: 0 0 25px rgba(0,117,9,0.5);
-	overflow: hidden;
+  background: linear-gradient(#1d7751, #0e382c);
+  border: 2px #25793b solid;
+  border-radius: 5px;
+  box-shadow: 0 0 25px rgb(0 117 9 / 50%);
+  color: #fff;
+  cursor: pointer;
+  font-family: Rajdhani, sans-serif;
+  font-size: 20px;
+  height: 40px;
+  line-height: 40px;
+  margin: 0 auto;
+  overflow: hidden;
+  text-align: center;
+  text-shadow: 0 0 10px rgb(255 255 255 / 30%);
+  transform: scale(1);
+  transition: 0.1s;
+  user-select: none;
+  width: 150px;
 }
 
 .tradeButton {
-  font-size: 60px;
-  font-family: 'Rajdhani', sans-serif;
-  text-align: center;
-  line-height: 85px;
-  color: #fff;
-  margin: 20px auto;
-  width: 350px;
-  height: 85px;
   background: linear-gradient(#1d7751, #0e382c);
   border: 3px #25793b solid;
   border-radius: 5px;
-  text-shadow: 0 0 20px rgba(255,255,255,0.3);
-  transition: .1s;
-  transform: scale(1);
+  box-shadow: 0 0 25px rgb(0 117 9 / 50%);
+  color: #fff;
   cursor: pointer;
-  -webkit-user-select: none;
-  box-shadow: 0 0 25px rgba(0,117,9,0.5);
+  font-family: Rajdhani, sans-serif;
+  font-size: 60px;
+  height: 85px;
+  line-height: 85px;
+  margin: 20px auto;
   overflow: hidden;
+  text-align: center;
+  text-shadow: 0 0 20px rgb(255 255 255 / 30%);
+  transform: scale(1);
+  transition: 0.1s;
+  user-select: none;
+  width: 350px;
 }
 
 .tradeButton:hover {
-  text-shadow: 0 0 20px rgba(255,255,255,0.5);
+  text-shadow: 0 0 20px rgb(255 255 255 / 50%);
   transform: scale(1.05);
 }
 
 .tradeButton:active {
   background: linear-gradient(#1f8258, #114435);
-  text-shadow: 0 0 20px rgba(255,255,255,0.5);
+  box-shadow: 0 0 30px rgb(43 137 68 / 50%);
+  text-shadow: 0 0 20px rgb(255 255 255 / 50%);
   transform: scale(1);
-  box-shadow: 0 0 30px rgba(43,137,68,0.5);
 }
 
-.tradeButton:after {
+.tradeButton::after {
+  background: rgb(255 255 255 / 50%);
   content: "";
+  display: block;
+  filter: blur(20px);
+  height: 150px;
+  left: -90px;
   position: relative;
   top: -120px;
-  left: -90px;
-  display: block;
-  width: 35px;
-  height: 150px;
-  background: rgba(255, 255, 255, 0.5);
   transform: rotate(35deg);
-  -webkit-filter: blur(20px);
   transition: none;
+  width: 35px;
 }
 
-.tradeButton:hover:after {
+.tradeButton:hover::after {
   left: 400px;
-  transition: .3s ease-in-out;
+  transition: 0.3s ease-in-out;
 }
 
 .clearGameState {
-	font-size: 17px;
-	font-family: 'Rajdhani', sans-serif;
-	text-align: center;
-	line-height: 40px;
-	color: #fff;
-	margin: 50px 0px 25px 20px;
-	width: 150px;
-	height: 40px;
-	background: linear-gradient(#1d7751, #0e382c);
-	border: 2px #25793b solid;
-	border-radius: 5px;
-	text-shadow: 0 0 10px rgba(255,255,255,0.3);
-	transition: .1s;
-	transform: scale(1);
-	cursor: pointer;
-	-webkit-user-select: none;
-	box-shadow: 0 0 25px rgba(0,117,9,0.5);
-	overflow: hidden;
+  background: linear-gradient(#1d7751, #0e382c);
+  border: 2px #25793b solid;
+  border-radius: 5px;
+  box-shadow: 0 0 25px rgb(0 117 9 / 50%);
+  color: #fff;
+  cursor: pointer;
+  font-family: Rajdhani, sans-serif;
+  font-size: 17px;
+  height: 40px;
+  line-height: 40px;
+  margin: 50px 0 25px 20px;
+  overflow: hidden;
+  text-align: center;
+  text-shadow: 0 0 10px rgb(255 255 255 / 30%);
+  transform: scale(1);
+  transition: 0.1s;
+  user-select: none;
+  width: 150px;
 }
 
-
 ::-webkit-scrollbar {
-	width: 17px;
+  width: 17px;
 }
 
 ::-webkit-scrollbar-track {
-   background-color: #101619;
+  background-color: #101619;
 }
 
 ::-webkit-scrollbar-thumb {
-   background-color: #25793B;
+  background-color: #25793b;
 }
 
-/*===============HELPERS===================*/
+/* ===============HELPERS=================== */
 
 .noselect {
-    -webkit-touch-callout: none;
-    -webkit-user-select: none;
-    -khtml-user-select: none;
-    -moz-user-select: none;
-    -ms-user-select: none;
-    user-select: none;
+  -webkit-touch-callout: none;
+  user-select: none;
+  user-select: none;
+  user-select: none;
+  user-select: none;
+  user-select: none;
 }
 
-/*===============MEDIA QUERIES=================*/
-@media only screen and (max-width: 1660px) {
-	.depositorSkinContainer {
-		left: 0;
+/* ===============MEDIA QUERIES================= */
+@media only screen and (width <= 1660px) {
+  .depositorSkinContainer {
+    background: rgb(10 10 10 / 80%);
     bottom: 0;
-    position: absolute;
     height: 80px;
-		background: rgba(10,10,10,.8);
-		width: 100%;
-	}
-
-	.jackpotDepositor {
-		height: 160px;
-	}
-
-	.modalMain.unbox {
-    position: absolute;
-    top: 0;
-    right: 0;
     left: 0;
-    bottom: 0;
-    margin: auto;
-    height: 300px;
-    width: 500px;
+    position: absolute;
+    width: 100%;
+  }
+
+  .jackpotDepositor {
+    height: 160px;
+  }
+
+  .modalMain.unbox {
     background: #101619;
     border: 1px #186144 solid;
-	}
-
-	.modalMain.winner {
-		transform: scale(.75);
-	}
-
-	.modalClose.unbox {
+    inset: 0;
+    height: 300px;
+    margin: auto;
     position: absolute;
-    right: 0;
-    left: 0;
-    bottom: 15px;
-    font-size: 20px;
-    font-family: 'Rajdhani', sans-serif;
-    text-align: center;
-    line-height: 40px;
-    color: #fff;
-    margin: 0 auto;
-    width: 150px;
-    height: 40px;
+    width: 500px;
+  }
+
+  .modalMain.winner {
+    transform: scale(0.75);
+  }
+
+  .modalClose.unbox {
     background: linear-gradient(#1d7751, #0e382c);
     border: 2px #25793b solid;
     border-radius: 5px;
-    text-shadow: 0 0 10px rgba(255,255,255,0.3);
-    transition: .1s;
-    transform: scale(1);
+    bottom: 15px;
+    box-shadow: 0 0 25px rgb(0 117 9 / 50%);
+    color: #fff;
     cursor: pointer;
-    -webkit-user-select: none;
-    box-shadow: 0 0 25px rgba(0,117,9,0.5);
-    overflow: hidden;
-	}
-
-	.modalMain > img {
-    display: block;
-    height: 200px;
-    width: 200px;
+    font-family: Rajdhani, sans-serif;
+    font-size: 20px;
+    height: 40px;
+    left: 0;
+    line-height: 40px;
     margin: 0 auto;
-	}
-
-	.jackpotStats {
-    height: 125px;
+    overflow: hidden;
     position: absolute;
     right: 0;
-    left: 0;
-	}
+    text-align: center;
+    text-shadow: 0 0 10px rgb(255 255 255 / 30%);
+    transform: scale(1);
+    transition: 0.1s;
+    user-select: none;
+    width: 150px;
+  }
 
+  .modalMain > img {
+    display: block;
+    height: 200px;
+    margin: 0 auto;
+    width: 200px;
+  }
+
+  .jackpotStats {
+    height: 125px;
+    left: 0;
+    position: absolute;
+    right: 0;
+  }
 }
 
-
-/*===============KEYFRAMES=================*/
+/* ===============KEYFRAMES================= */
 
 @keyframes infRotate {
-	from {
-		-ms-transform: rotate(0deg) scale(1.75);
-    -moz-transform: rotate(0deg) scale(1.75);
-    -webkit-transform: rotate(0deg) scale(1.75);
-    -o-transform: rotate(0deg) scale(1.75);
+  from {
     transform: rotate(0deg) scale(1.75);
-	} to {
-		-ms-transform: rotate(360deg) scale(1.75);
-    -moz-transform: rotate(360deg) scale(1.75);
-    -webkit-transform: rotate(360deg) scale(1.75);
-    -o-transform: rotate(360deg) scale(1.75);
+    transform: rotate(0deg) scale(1.75);
+    transform: rotate(0deg) scale(1.75);
+    transform: rotate(0deg) scale(1.75);
+    transform: rotate(0deg) scale(1.75);
+  }
+
+  to {
     transform: rotate(360deg) scale(1.75);
-	}
+    transform: rotate(360deg) scale(1.75);
+    transform: rotate(360deg) scale(1.75);
+    transform: rotate(360deg) scale(1.75);
+    transform: rotate(360deg) scale(1.75);
+  }
 }

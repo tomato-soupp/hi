@@ -1,27 +1,34 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
   <head>
+    <meta charset="utf-8" />
     <link rel="stylesheet" href="css/styles.css" />
-    <link rel="icon" href="img/mlg-favicon.png" />
+    <link rel="icon" type="image/png" href="/storage/images/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/storage/images/favicon.svg" />
+    <link rel="shortcut icon" href="/storage/images/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/storage/images/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="PeteZah" />
+    <link rel="manifest" href="/storage/images/site.webmanifest" />
     <link rel="shortcut icon" href="img/mlg-favicon.png" type="image/x-icon" />
     <link rel="apple-touch-icon" href="img/mlg-favicon.png" type="image/x-icon" />
     <title>Online Soundboard</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="title" content="Online Soundboard" />
-    <meta name="description" content="A collection of sounds to play out of context. Perfect for school! Just play it when your teacher is talking and I bet they will love it!" />
+    <meta
+      name="description"
+      content="A collection of sounds to play out of context. Perfect for school! Just play it when your teacher is talking and I bet they will love it!"
+    />
     <meta name="robots" content="index, follow" />
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <link rel="manifest" href="./manifest.json" />
     <link rel="stylesheet" href="css/spinner.css" />
     <script>
-      if ("serviceWorker" in navigator) {
+      if ('serviceWorker' in navigator) {
         navigator.serviceWorker
-          .register("/sw.js")
+          .register('/sw.js')
           .then(function (registration) {
-            console.log("Service worker registered:", registration);
+            console.log('Service worker registered:', registration);
           })
           .catch(function (error) {
-            console.log("Service worker registration failed:", error);
+            console.log('Service worker registration failed:', error);
           });
       }
     </script>
